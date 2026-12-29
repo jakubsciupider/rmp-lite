@@ -93,4 +93,78 @@ public class ProfessorsController : Controller
         await LoadOptionsAsync();
         return View(form);
     }
+
+    [HttpGet]
+    public async Task<IActionResult> Edit(int id)
+    {
+        var professor = await _context.Professors
+            .AsNoTracking()
+            .FirstOrDefaultAsync(p => p.Id == id);
+
+        if (professor is null)
+        {
+            return NotFound();
+        }
+
+        var form = new ProfessorFormViewModel
+        {
+            AcademicTitle = professor.AcademicTitle,
+            FirstName = professor.FirstName,
+            LastName = professor.LastName,
+            Email= professor.Email,
+            DepartmentId = professor.DepartmentId,
+            Room = professor.Room,
+            BirthDate = professor.BirthDate,
+        };
+
+        ViewBag.ProfessorId = professor.Id;
+        await LoadOptionsAsync();
+        return View(form);
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Edit(int id, ProfessorFormViewModel form)
+    {
+        var professor = await _context.Professors.FindAsync(id);
+
+        if (professor is null)
+        {
+            return NotFound();
+        }
+
+        if (ModelState.IsValid)
+        {
+            if (!await _context.Departments.AnyAsync(d => d.Id == form.DepartmentId))
+            {
+                ModelState.AddModelError(nameof(form.DepartmentId), "Wybierz istniejący dział.");
+            }
+        }
+
+        if (ModelState.IsValid)
+        {
+            professor.AcademicTitle = form.AcademicTitle.Trim();
+            professor.FirstName = form.FirstName.Trim();
+            professor.LastName = form.LastName.Trim();
+            professor.Email = form.Email.Trim();
+            professor.DepartmentId = form.DepartmentId!.Value;
+            professor.Room = form.Room.Trim();
+            professor.BirthDate = form.BirthDate!.Value;
+
+            try
+            {
+                await _context.SaveChangesAsync();
+                return RedirectToAction(nameof(Index));
+            }
+            catch (DbUpdateException)
+            {
+                ModelState.AddModelError(string.Empty, "Nie zapisano zmian. Sprawdź ograniczenia bazy.");
+            }
+        }
+
+        ViewBag.ProfessorId = id;
+        await LoadOptionsAsync();
+        return View(form);
+    }
+
 }

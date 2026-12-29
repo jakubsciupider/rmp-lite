@@ -1,0 +1,63 @@
+﻿@model rmp_lite.ViewModels.ProfessorFormViewModel
+
+<h1 class="mb-3">Dodaj profesora</h1>
+<div class="card shadow-sm">
+    <div class="card-body">
+        <form asp-action="Edit" asp-route-id="@ViewBag.ProfessorId" method="post" class="row g-3">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="col-md-6">
+                <label asp-for="AcademicTitle" class="form-label">Tytuł</label>
+                <input asp-for="AcademicTitle" class="form-control" />
+                <span asp-validation-for="AcademicTitle" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="FirstName" class="form-label">Imię</label>
+                <input asp-for="FirstName" class="form-control" />
+                <span asp-validation-for="FirstName" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="LastName" class="form-label">Nazwisko</label>
+                <input asp-for="LastName" class="form-control" />
+                <span asp-validation-for="LastName" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Email" class="form-label">Email</label>
+                <input asp-for="Email" class="form-control" />
+                <span asp-validation-for="Email" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="DepartmentId" class="form-label">Dział</label>
+                <select asp-for="DepartmentId" asp-items="ViewBag.Departments"
+                        class="form-select">
+                    <option value="">-- wybierz dział --</option>
+                </select>
+                <span asp-validation-for="DepartmentId" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="Room" class="form-label">Pokój</label>
+                <input asp-for="Room" class="form-control" />
+                <span asp-validation-for="Room" class="text-danger"></span>
+            </div>
+
+            <div class="col-md-6">
+                <label asp-for="BirthDate" class="form-label">Data urodzenia</label>
+                <input asp-for="BirthDate" type="date" class="form-control" />
+                <span asp-validation-for="BirthDate" class="text-danger"></span>
+            </div>
+
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary">Zapisz zmiany</button>
+                <a asp-action="Index" class="btn btn-outline-secondary">Anuluj</a>
+            </div>
+        </form>
+    </div>  
+</div>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
