@@ -26,7 +26,7 @@ public partial class AppDbContext : DbContext
     {
         modelBuilder.Entity<Course>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Courses__3214EC079675690F");
+            entity.HasKey(e => e.Id).HasName("PK__Courses__3214EC07AF2E946B");
 
             entity.Property(e => e.Title).HasMaxLength(150);
 
@@ -38,18 +38,21 @@ public partial class AppDbContext : DbContext
 
         modelBuilder.Entity<Department>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Departme__3214EC0765B38EBA");
+            entity.HasKey(e => e.Id).HasName("PK__Departme__3214EC07088B31A2");
 
             entity.Property(e => e.Name).HasMaxLength(100);
         });
 
         modelBuilder.Entity<Professor>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Professo__3214EC07DDA4D34D");
+            entity.HasKey(e => e.Id).HasName("PK__Professo__3214EC07A5DCAA8B");
 
-            entity.Property(e => e.AvgRating).HasColumnType("decimal(4, 2)");
+            entity.Property(e => e.AcademicTitle).HasMaxLength(15);
+            entity.Property(e => e.BirthDate).HasDefaultValue(new DateOnly(1980, 1, 1));
+            entity.Property(e => e.Email).HasMaxLength(200);
             entity.Property(e => e.FirstName).HasMaxLength(55);
             entity.Property(e => e.LastName).HasMaxLength(55);
+            entity.Property(e => e.Room).HasMaxLength(10);
 
             entity.HasOne(d => d.Department).WithMany(p => p.Professors)
                 .HasForeignKey(d => d.DepartmentId)
@@ -59,7 +62,7 @@ public partial class AppDbContext : DbContext
 
         modelBuilder.Entity<Review>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__Reviews__3214EC0726D2CEBC");
+            entity.HasKey(e => e.Id).HasName("PK__Reviews__3214EC078EC9A3C2");
 
             entity.Property(e => e.Comment).HasMaxLength(500);
             entity.Property(e => e.CreatedAt)
@@ -79,7 +82,7 @@ public partial class AppDbContext : DbContext
 
         modelBuilder.Entity<ReviewAudit>(entity =>
         {
-            entity.HasKey(e => e.Id).HasName("PK__ReviewAu__3214EC0797FF0EFA");
+            entity.HasKey(e => e.Id).HasName("PK__ReviewAu__3214EC07A0BD26EA");
 
             entity.ToTable("ReviewAudit");
 

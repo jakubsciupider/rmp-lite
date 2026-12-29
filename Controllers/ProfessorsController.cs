@@ -14,6 +14,7 @@ public class ProfessorsController : Controller
     public async Task<IActionResult> Index()
     {
         var professors = await _context.Professors
+        .Include(p => p.Department)
         .AsNoTracking()
         .ToListAsync();
         return View(professors);

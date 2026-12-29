@@ -7,13 +7,19 @@ public partial class Professor
 {
     public int Id { get; set; }
 
+    public string AcademicTitle { get; set; } = null!;
+
     public string FirstName { get; set; } = null!;
 
     public string LastName { get; set; } = null!;
 
+    public string Email { get; set; } = null!;
+
     public int DepartmentId { get; set; }
 
-    public decimal AvgRating { get; set; }
+    public string Room { get; set; } = null!;
+
+    public DateOnly BirthDate { get; set; }
 
     public virtual Department Department { get; set; } = null!;
 

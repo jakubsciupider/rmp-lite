@@ -19,10 +19,13 @@ GO
 
 CREATE TABLE Professors (
     Id INT IDENTITY(1,1) PRIMARY KEY,
+    AcademicTitle NVARCHAR(15) NOT NULL,
     FirstName NVARCHAR(55) NOT NULL,
     LastName NVARCHAR(55) NOT NULL,
+    Email NVARCHAR(200) NOT NULL,
     DepartmentId INT NOT NULL FOREIGN KEY REFERENCES Departments(Id),
-    AvgRating DECIMAL(4,2) NOT NULL DEFAULT 0.00
+    Room NVARCHAR(10) NOT NULL,
+    BirthDate DATE NOT NULL DEFAULT '1980-01-01'
 );
 GO
 
@@ -66,23 +69,26 @@ INSERT INTO Courses (Title, DepartmentId) VALUES
 (N'Sieci komputerowe', 5);
 GO
 
-INSERT INTO Professors (FirstName, LastName, DepartmentId) VALUES
-(N'Jan', N'Kowalski', 2),
-(N'Anna', N'Nowak', 1),
-(N'Piotr', N'Nowak', 3),
-(N'Jakub', N'Wójcik', 5),
-(N'Małgorzata', N'Kaczmarczyk', 4),
-(N'Jan', N'Lis', 2),
-(N'Tomasz', N'Wiśniewski', 1),
-(N'Katarzyna', N'Kowalczyk', 3),
-(N'Michał', N'Kamiński', 4),
-(N'Agnieszka', N'Lewandowska', 5),
-(N'Paweł', N'Zieliński', 1),
-(N'Magdalena', N'Szymańska', 2),
-(N'Marcin', N'Woźniak', 3),
-(N'Ewa', N'Dąbrowska', 4),
-(N'Łukasz', N'Kozłowski', 5),
-(N'Karolina', N'Mazur', 2);
+USE AppDB;
+GO
+
+INSERT INTO Professors (AcademicTitle, FirstName, LastName, Email, DepartmentId, Room, BirthDate) VALUES
+(N'dr hab.', N'Jan', N'Kowalski', N'jan.kowalski@uken.krakow.pl', 2, N'401N', '1976-04-12'),
+(N'dr', N'Anna', N'Nowak', N'anna.nowak@uken.krakow.pl', 1, N'402N', '1984-09-23'),
+(N'dr inż.', N'Piotr', N'Nowak', N'piotr.nowak@uken.krakow.pl', 3, N'403N', '1981-02-17'),
+(N'dr', N'Jakub', N'Wójcik', N'jakub.wojcik@uken.krakow.pl', 5, N'404N', '1987-11-05'),
+(N'dr hab.', N'Małgorzata', N'Kaczmarczyk', N'malgorzata.kaczmarczyk@uken.krakow.pl', 4, N'405N', '1974-06-30'),
+(N'mgr', N'Jan', N'Lis', N'jan.lis@uken.krakow.pl', 2, N'406N', '1992-01-19'),
+(N'dr inż.', N'Tomasz', N'Wiśniewski', N'tomasz.wisniewski@uken.krakow.pl', 1, N'407N', '1979-08-14'),
+(N'dr', N'Katarzyna', N'Kowalczyk', N'katarzyna.kowalczyk@uken.krakow.pl', 3, N'408N', '1985-03-27'),
+(N'prof. dr hab.', N'Michał', N'Kamiński', N'michal.kaminski@uken.krakow.pl', 4, N'409N', '1969-12-03'),
+(N'dr', N'Agnieszka', N'Lewandowska', N'agnieszka.lewandowska@uken.krakow.pl', 5, N'410N', '1986-07-11'),
+(N'dr inż.', N'Paweł', N'Zieliński', N'pawel.zielinski@uken.krakow.pl', 1, N'411N', '1982-10-22'),
+(N'dr', N'Magdalena', N'Szymańska', N'magdalena.szymanska@uken.krakow.pl', 2, N'412N', '1988-05-09'),
+(N'dr', N'Marcin', N'Woźniak', N'marcin.wozniak@uken.krakow.pl', 3, N'413N', '1983-09-02'),
+(N'dr hab.', N'Ewa', N'Dąbrowska', N'ewa.dabrowska@uken.krakow.pl', 4, N'415N', '1975-11-28'),
+(N'dr inż.', N'Łukasz', N'Kozłowski', N'lukasz.kozlowski@uken.krakow.pl', 5, N'417N', '1980-04-16'),
+(N'mgr', N'Karolina', N'Mazur', N'karolina.mazur@uken.krakow.pl', 2, N'420N', '1993-03-08');
 GO
 
 SELECT * FROM Departments;

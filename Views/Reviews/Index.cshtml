@@ -3,5 +3,5 @@
 <h1>Lista opinii według anonimowych użytkowników:</h1>
 @foreach (var review in Model)
 {
-    <p>@review.Professor.FirstName @review.Professor.LastName @review.Rating @review.Difficulty @review.Comment @review.CreatedAt</p>
+    <p>@review.Professor.AcademicTitle @review.Professor.FirstName @review.Professor.LastName @review.Rating @review.Difficulty @review.Comment @review.CreatedAt</p>
 }
