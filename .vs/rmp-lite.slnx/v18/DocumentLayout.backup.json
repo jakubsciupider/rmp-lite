@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\controllers\\professorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:controllers\\professorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -13,14 +21,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\views\\professors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:views\\professors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\controllers\\professorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:controllers\\professorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -46,17 +46,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
               "ToolTip": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Views\\Shared\\_Layout.cshtml",
               "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAtAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-29T20:05:30.231Z",
               "EditorCaption": "",
@@ -64,7 +64,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Views\\Reviews\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Reviews\\Index.cshtml",
@@ -73,25 +73,25 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-29T19:54:16.99Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "ReviewsController.cs",
               "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Controllers\\ReviewsController.cs",
               "RelativeDocumentMoniker": "Controllers\\ReviewsController.cs",
               "ToolTip": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Controllers\\ReviewsController.cs",
               "RelativeToolTip": "Controllers\\ReviewsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-29T19:52:49.793Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Views\\Professors\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Professors\\Index.cshtml",
@@ -104,7 +104,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "ProfessorsController.cs",
               "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Controllers\\ProfessorsController.cs",
               "RelativeDocumentMoniker": "Controllers\\ProfessorsController.cs",
@@ -113,6 +113,7 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-29T19:40:02.744Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {

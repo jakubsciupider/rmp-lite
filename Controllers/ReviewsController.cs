@@ -17,6 +17,7 @@ public class ReviewsController : Controller
         .Include(r => r.Professor)
         .Include(r => r.Course)
         .AsNoTracking()
+        .OrderByDescending(r => r.Rating)
         .ToListAsync();
         return View(reviews);
     }
