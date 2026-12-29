@@ -1,0 +1,7 @@
+﻿@model IEnumerable<rmp_lite.Models.Professor>
+
+<h1>Lista profesorów</h1>
+@foreach (var professor in Model)
+{
+    <p>@professor.FirstName @professor.LastName</p>
+}

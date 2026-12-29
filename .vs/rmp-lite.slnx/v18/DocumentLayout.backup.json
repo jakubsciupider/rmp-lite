@@ -3,12 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\controllers\\professorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:controllers\\professorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\views\\professors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:views\\professors\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|c:\\users\\jakub\\desktop\\studia\\bazy danych w aplikacjach internetowych\\rmp-lite\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E24225F6-2B3B-8A40-D88D-0A2629CA2756}|rmp-lite.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,26 +39,80 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-29T19:24:23.016Z",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Views\\Professors\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Professors\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Views\\Professors\\Index.cshtml",
+              "RelativeToolTip": "Views\\Professors\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-29T19:43:59.437Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "ProfessorsController.cs",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Controllers\\ProfessorsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProfessorsController.cs",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Controllers\\ProfessorsController.cs",
+              "RelativeToolTip": "Controllers\\ProfessorsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T19:40:02.744Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T19:38:57.7Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T19:30:30.789Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-29T19:24:23.016Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Jakub\\Desktop\\Studia\\Bazy danych w aplikacjach internetowych\\rmp-lite\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-29T19:25:04.239Z",
               "EditorCaption": "",
