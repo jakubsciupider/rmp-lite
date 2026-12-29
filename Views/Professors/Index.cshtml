@@ -3,5 +3,9 @@
 <h1>Lista profesorów</h1>
 @foreach (var professor in Model)
 {
-    <p>@professor.AcademicTitle @professor.FirstName @professor.LastName @professor.Email @professor.Department?.Name @professor.Room @professor.BirthDate</p>
+    <p>
+        @professor.AcademicTitle @professor.FirstName @professor.LastName @professor.Email @professor.Department?.Name @professor.Room <a asp-action="Details" asp-route-id="@professor.Id">
+        Szczegóły
+    </a>
+</p>
 }

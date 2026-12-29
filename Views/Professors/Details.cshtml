@@ -1,0 +1,27 @@
+﻿@model rmp_lite.Models.Professor
+
+<h1 class="mb-3">Szczegóły pracownika</h1>
+<div class="card shadow-sm mb-3">
+    <div class="card-body">
+        <h4>@Model.FirstName @Model.LastName</h4>
+        <dl class="row">
+            <dt class="col-sm-4">Tytuł</dt>
+            <dd class="col-sm-8">@Model.AcademicTitle</dd>
+            <dt class="col-sm-4">Imie</dt>
+            <dd class="col-sm-8">@Model.FirstName</dd>
+            <dt class="col-sm-4">Nazwisko</dt>
+            <dd class="col-sm-8">@Model.LastName</dd>
+            <dt class="col-sm-4">Email</dt>
+            <dd class="col-sm-8">@Model.Email</dd>
+            <dt class="col-sm-4">Dział</dt>
+            <dd class="col-sm-8">@Model.Department?.Name</dd>
+            <dt class="col-sm-4">Pokój</dt>
+            <dd class="col-sm-8">@Model.Room</dd>
+            <dt class="col-sm-4">Data urodzenia</dt>
+            <dd class="col-sm-8">@Model.BirthDate.ToString("dd.MM.yyyy")</dd>
+        </dl>
+    </div>
+</div>
+<a asp-action="Edit" asp-route-id="@Model.Id"
+   class="btn btn-primary">Edytuj</a>
+<a asp-action="Index" class="btn btn-outline-secondary">Powrót do listy</a>

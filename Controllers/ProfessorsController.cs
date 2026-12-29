@@ -19,4 +19,22 @@ public class ProfessorsController : Controller
         .ToListAsync();
         return View(professors);
     }
+
+    public async Task<IActionResult> Details(int id)
+    {
+        var professor = await _context.Professors
+        .Include(e => e.Department)
+        .AsNoTracking()
+        .FirstOrDefaultAsync(e => e.Id == id);
+
+        if (professor is null)
+        {
+            return NotFound();
+        }
+
+        return View(professor);
+    }
+
+
+
 }
