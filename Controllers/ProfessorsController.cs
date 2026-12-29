@@ -1,6 +1,9 @@
 ﻿using rmp_lite.Data;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using rmp_lite.Models;
+using rmp_lite.ViewModels;
+using Microsoft.AspNetCore.Mvc.Rendering;
 
 namespace rmp_lite.Controllers;
 
@@ -35,6 +38,11 @@ public class ProfessorsController : Controller
         return View(professor);
     }
 
+    private async Task LoadOptionsAsync()
+    {
+        ViewBag.Departments = new SelectList(
+            await _context.Departments.OrderBy(d => d.Name)
+            .ToListAsync(), "Id", "Name");
 
-
+    }
 }
