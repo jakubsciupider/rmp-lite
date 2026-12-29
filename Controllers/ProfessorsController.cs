@@ -45,4 +45,52 @@ public class ProfessorsController : Controller
             .ToListAsync(), "Id", "Name");
 
     }
+
+    [HttpGet]
+    public async Task<IActionResult> Create()
+    {
+        await LoadOptionsAsync();
+        return View(new ProfessorFormViewModel());
+    }
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> Create(ProfessorFormViewModel form)
+    {
+        if (ModelState.IsValid)
+        {
+            if (!await _context.Departments.AnyAsync(
+            d => d.Id == form.DepartmentId))
+                ModelState.AddModelError(nameof(form.DepartmentId),
+                "Wybierz istniejący dział.");
+
+        }
+        if (ModelState.IsValid)
+        {
+            var professor = new Professor
+            {   
+                AcademicTitle = form.AcademicTitle,
+                FirstName = form.FirstName,
+                LastName = form.LastName,
+                Email = form.Email,
+                DepartmentId = form.DepartmentId!.Value,
+                Room = form.Room,
+                BirthDate = form.BirthDate!.Value
+            };
+
+            _context.Professors.Add(professor);
+            try
+            {
+                await _context.SaveChangesAsync();
+                return RedirectToAction(nameof(Index));
+            }
+            catch (DbUpdateException)
+            {
+                ModelState.AddModelError("",
+                "Nie zapisano danych. Sprawdź ograniczenia bazy.");
+            }
+        }
+        await LoadOptionsAsync();
+        return View(form);
+    }
 }
