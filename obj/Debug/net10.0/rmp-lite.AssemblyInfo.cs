@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("rmp-lite")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+768497c830085baab575559914dbb4899b953456")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e64175a758c07dcd9b2d55c2c706bbd42d6ac9d7")]
 [assembly: System.Reflection.AssemblyProductAttribute("rmp-lite")]
 [assembly: System.Reflection.AssemblyTitleAttribute("rmp-lite")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
